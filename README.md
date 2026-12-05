@@ -7,6 +7,16 @@
 
 ---
 
+## 실제 화면 미리보기
+
+### 카톡 PC 스타일 독립 채팅 창 & 블아 SD 이모티콘 36종
+![PeachTalk PC 멀티 윈도우 및 SD 이모티콘 미리보기](docs/preview-multiwindow.png)
+
+### 투명한 기억 메모 · 감정 시스템 & 시크릿 임시 채팅 창
+![PeachTalk PC 투명한 기억 메모 및 시크릿 임시 채팅 미리보기](docs/preview-profile-secret.png)
+
+---
+
 ## 다운로드
 
 **[최신 버전 다운로드 (Release v1.0.0)](https://github.com/tuna-dots/PeachTalk-PC/releases/latest)**
