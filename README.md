@@ -3,7 +3,7 @@
 > **Windows PC 전용 · 100% 로컬 오프라인 공개판**  
 > 블루 아카이브 전체 학생 152명과 나누는 모모톡 스타일 AI 데스크톱 메신저
 
-![PeachTalk PC 사용 가이드](docs/peachtalk-pc-guide.png)
+![PeachTalk PC 사용 가이드](docs/peachtalk-pc-guide-v2.png)
 
 ---
 
