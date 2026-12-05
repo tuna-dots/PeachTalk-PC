@@ -3,14 +3,14 @@
 > **Windows PC 전용 · 100% 로컬 오프라인 공개판**  
 > 블루 아카이브 전체 학생 152명과 나누는 모모톡 스타일 AI 데스크톱 메신저
 
-![PeachTalk PC 사용 가이드](docs/peachtalk-pc-guide-v2.png)
+![PeachTalk PC 사용 가이드](docs/peachtalk-pc-guide-v3.png)
 
 ---
 
 ## 실제 화면 미리보기
 
 ### 카톡 PC 스타일 독립 채팅 창 & 블아 SD 이모티콘 36종
-![PeachTalk PC 멀티 윈도우 및 SD 이모티콘 미리보기](docs/preview-multiwindow.png)
+![PeachTalk PC 멀티 윈도우 및 SD 이모티콘 미리보기](docs/preview-multiwindow-v2.png)
 
 ### 투명한 기억 메모 · 감정 시스템 & 시크릿 임시 채팅 창
 ![PeachTalk PC 투명한 기억 메모 및 시크릿 임시 채팅 미리보기](docs/preview-profile-secret.png)
@@ -41,7 +41,7 @@
 
 1. **[Release v1.0.0](https://github.com/tuna-dots/PeachTalk-PC/releases/latest)** 에서 `PeachTalk-PC-Windows.zip`을 다운로드해 압축을 풉니다.
 2. 폴더 안의 `peachtalk.exe`를 실행합니다.
-3. 우측 상단 **톱니바퀴(설정)** 에서 **ChatGPT로 로그인**하거나 **Claude(Anthropic) · OpenAI · Gemini API 키** 또는 로컬 Ollama를 연결합니다. *(BYOK 모델 칸의 새로고침 버튼으로 최신 모델 목록을 바로 불러올 수 있습니다!)*
+3. 우측 상단 **톱니바퀴(설정)** 에서 **ChatGPT로 로그인**하거나 **Claude(Anthropic) · OpenAI · Gemini · Grok(xAI) API 키**, **로컬 CLI (`claude` · `codex` · `gemini` · 사용자 지정 CLI)**, 또는 로컬 Ollama를 연결합니다. *(BYOK 모델 칸의 새로고침 버튼으로 최신 모델 목록을 바로 불러올 수 있습니다!)*
 4. 상단 **선생님 소개**에 본인의 소개와 수면 시간을 적어 두고 대화를 시작하세요!
 
 ---
