@@ -9,6 +9,9 @@
 
 ## 실제 화면 미리보기
 
+### 동아리 · 자유 조합 단톡방 & 152명 공식 호칭 · 기억 연동
+![PeachTalk PC 단톡방 및 공식 호칭·기억 연동 미리보기](docs/preview-groupchat.png)
+
 ### 카톡 PC 스타일 독립 채팅 창 & 블아 SD 이모티콘 36종
 ![PeachTalk PC 멀티 윈도우 및 SD 이모티콘 미리보기](docs/preview-multiwindow-v2.png)
 
